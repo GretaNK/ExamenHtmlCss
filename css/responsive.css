@@ -94,6 +94,19 @@
         }
     }
 
+    footer{
+        height: max-content;
+        flex-direction: column;
+        .footer-left{
+            margin-bottom: 3.5rem;
+        }
+        .footer-menu{
+            flex-direction: column;
+            text-align: center;
+            gap: 1rem;
+        }
+    }
+
 
 }
 
