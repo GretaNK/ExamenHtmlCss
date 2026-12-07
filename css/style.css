@@ -322,3 +322,27 @@ section{
     }
 
 }
+
+
+footer{
+    height: 15dvh;
+    background: linear-gradient(90deg, rgb(25, 30, 53), rgb(53, 65, 121));
+    color: var(--light);
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+    align-items: center;
+    .footer-left{
+        span{
+            font-size: 1.1rem;
+        }
+    }
+    .footer-menu{
+        display: inherit;
+        gap: 3rem;
+        a{
+            color: var(--light);
+            font-size: 1.1rem;
+        }
+    }
+}
