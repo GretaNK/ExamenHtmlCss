@@ -140,7 +140,45 @@ header{
             }
         }
     }
-    
+    .form-header{
+        position: absolute;
+        z-index: 120;
+        background-color: rgba(255, 255, 255, 0.282);
+    }
+    .circle1,
+    .circle2,
+    .circle3,
+    .circle4{
+        border-radius: 100px;
+    }
+    .circle1{
+        height: 30px;
+        width: 30px;
+    }
+    .circle2{
+        height: 50px;
+        width: 50px;
+    }
+    .circle3{
+        height: 60px;
+        width: 60px;
+    }
+    .circle4{
+        height: 100px;
+        width: 100px;
+    }
+    .carre1,
+    .carre2{
+        border-radius: 20px;
+    }
+    .carre1{
+        height: 80px;
+        width: 80px;
+    }
+    .carre2{
+        height: 120px;
+        width: 120px;
+    }
     
 }
 
