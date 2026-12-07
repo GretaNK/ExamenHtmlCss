@@ -370,12 +370,13 @@ section{
     width: 100%;
     background-size: 90px 90px;
     background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.072) 3px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 3px, transparent 1px);
     position: absolute;
     z-index: 100;
     top: 0;
     left: 0;
+    animation: grille 10s infinite linear;
 }
 
 .section-formulaire{
