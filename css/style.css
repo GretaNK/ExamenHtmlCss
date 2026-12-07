@@ -478,7 +478,7 @@ section{
 
 .section-formulaire,
 header{
-    background-image: linear-gradient(120deg, var(--secondary), var(--primary));
+    background-image: linear-gradient(120deg, #6e8bd7, #d782d4);
 }
 
 
