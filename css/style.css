@@ -6,6 +6,7 @@
 
 body{
     font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--light);
 }
 
 a{
@@ -15,9 +16,12 @@ a{
 
 :root{
     --light: white;
+    --medium: #f1f1f1;
+    --medium-darker: #e2e1e1;
     --dark: black;
     --primary: #ca6ce4;
     --secondary: #6a64d2;
+    --text-medium: rgb(151, 151, 151);
 }
 
 nav{
@@ -57,6 +61,7 @@ header{
     color: var(--light);
     background-image: linear-gradient(120deg, var(--secondary), var(--primary));
     text-align: center;
+    margin-bottom: 10dvh;
     h2{
         font-weight: normal;
         letter-spacing: 2px;
@@ -98,4 +103,87 @@ header{
             margin: 10px auto;
         }
     }
+}
+
+section{
+    padding: 10dvh 5vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    h2{
+        font-weight: 500;
+        font-size: 4rem;
+        background: linear-gradient(90deg, var(--secondary), var(--primary));
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+    .section-line{
+        width: 80px;
+        height: 5px;
+        background-image: linear-gradient(90deg, var(--primary), var(--secondary));
+        margin: 2rem 0 3rem;
+    }
+}
+
+
+.section-about{
+    background-color: var(--medium);
+    .about-content{
+        display: flex;
+        align-items: center;
+        width: 100%;
+        gap: 9rem;
+        .about-img{
+            height: 60dvh;
+            width: 700px;
+            object-position: center;
+            object-fit: cover;
+            overflow: hidden;
+            border-radius: 30px;
+            img{
+                height: 100%;
+                width: 100%;
+            }
+        }
+        .about-text{
+            width: 60%;
+            h3{
+                font-size: 3.5rem;
+                font-weight: 500;
+                line-height: 4rem;
+            }
+            p{
+                font-size: 1.45rem;
+                line-height: 3rem;
+                margin-top: 3rem;
+                color: var(--text-medium);
+            }
+            .about-btns{
+                margin: 3rem 0;
+                display: inherit;
+                flex-wrap: wrap;
+                row-gap: 2rem;
+                gap: 50px;
+                width: 100%;
+                .info-btn{
+                    font-size: 1.2rem;
+                    color: var(--secondary);
+                }
+                
+            }
+        }
+    }
+
+}
+
+.info-btn{
+    padding: 1rem 2rem;
+    width: max-content;
+    border-radius: 50px;
+    background-color: var(--light);
+    border: 1px solid var(--medium-darker);
+    display: inline-block;
+    margin: 10px 20px 10px 0;
 }
