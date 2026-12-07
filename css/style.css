@@ -188,14 +188,15 @@ header{
         width: 130px;
         top: 65%;
         left: 13%;
-        transform: rotate(45deg);
+        transform-origin: top left;
+        animation: forme4 infinite ease-in-out 10s;
     }
     .carre2{
         height: 150px;
         width: 150px;
         top: 70%;
         left: 80%;
-        transform: rotate(45deg);
+        animation: forme4 15s infinite ease-in-out;
     }
     
 }
