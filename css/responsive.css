@@ -72,6 +72,27 @@
         }
     }
     
+    .section-formulaire{
+        .form-section-content{
+            p{
+                width: 95%;
+            }
+            form{
+                width: 95%;
+                .form-top{
+                    flex-direction: column;
+                    width: 100%;
+                    .input-cont{
+                        width: 100%;
+                        input{
+                            width: 100%;
+                        }
+                    }
+                }
+                
+            }
+        }
+    }
 
 
 }
