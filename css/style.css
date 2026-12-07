@@ -22,6 +22,7 @@ a{
     --primary: #ca6ce4;
     --secondary: #6a64d2;
     --text-medium: rgb(151, 151, 151);
+    --text-medium-dark: rgb(111, 111, 111);
 }
 
 nav{
@@ -170,6 +171,8 @@ section{
                 .info-btn{
                     font-size: 1.2rem;
                     color: var(--secondary);
+                    padding: 1rem 2rem;
+                    border: 1px solid var(--medium-darker);
                 }
                 
             }
@@ -179,11 +182,68 @@ section{
 }
 
 .info-btn{
-    padding: 1rem 2rem;
     width: max-content;
     border-radius: 50px;
     background-color: var(--light);
-    border: 1px solid var(--medium-darker);
     display: inline-block;
     margin: 10px 20px 10px 0;
+}
+
+.section-work{
+    .card-container{
+        display: inherit;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        width: 100%;
+        row-gap: 100px;
+        .card{
+            width: 26vw;
+            overflow: hidden;
+            height: 700px;
+            border-radius: 30px;
+            box-shadow: var(--medium) 0 0 10px 10px;
+            .card-img{
+                position: relative;
+                width: 100%;
+                height: 35%;
+                overflow: hidden;
+                img{
+                    
+                    width: 100%;
+                }
+                div{
+                    position: absolute;
+                    height: 100%;
+                    width: 100%;
+                    background-color: #ba77de36;
+                    z-index: 100;
+                    top: 0;
+                    left: 0;
+                    display: none;
+                }
+            }
+            .card-txt{
+                padding: 50px;
+                h3{
+                    font-size: 1.9rem;
+                    font-weight: normal;
+                    margin-bottom: 3rem;
+                }
+                p{
+                    color: var(--text-medium);
+                    font-size: 1.3rem;
+                    line-height: 2.5rem;
+                }
+                .card-btns{
+                    margin-top: 1.5rem;
+                    span{
+                        padding: 10px 15px;
+                        background-color: var(--medium);
+                        color: var(--text-medium-dark);
+                    }
+                }
+                
+            }
+        }
+    }
 }
