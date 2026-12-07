@@ -376,27 +376,36 @@ section{
                         color: var(--light);
                         border: 1px var(--light) solid;
                         background-color: rgba(255, 255, 255, 0.353);
+                        outline: none;
+                        transition: background-color 0.2s linear, border-color 0.2s linear;
+                        &:focus{
+                            background-color: rgba(255, 255, 255, 0.421);
+                            border-color:var(--secondary) ;
+                        }
                     }
                     textarea{
                         height: 250px;
                     }
                 }
                 button{
-                        width: 100%;
-                        border-radius: 40px;
-                        padding: 20px;
-                        font-size: 1rem;
-                        color: var(--light);
-                        border: none;
-                        background: linear-gradient(90deg, rgb(134, 153, 251), rgb(135, 128, 252));
-                        font-weight: bold;
-                        margin-top: 3.5rem;
+                    width: 100%;
+                    border-radius: 40px;
+                    padding: 25px;
+                    font-size: 1.2rem;
+                    color: var(--light);
+                    border: none;
+                    background: linear-gradient(90deg, rgb(118, 137, 231), rgb(126, 92, 185));
+                    font-weight: bold;
+                    margin-top: 3.5rem;
+                    transition: transform 0.15s linear, box-shadow 0.15s linear;
+                    &:hover{
+                        transform: translateY(-3px);
+                        box-shadow: 0 10px 20px 10px rgba(118, 137, 231, 0.305);
+                    }
                 }
             }
         }
     }
-    
-
 }
 
 .section-formulaire,
