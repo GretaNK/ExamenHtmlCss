@@ -140,65 +140,81 @@ header{
             }
         }
     }
-    .form-header{
-        position: absolute;
-        z-index: 120;
-        background-color: rgba(255, 255, 255, 0.136);
-    }
-    .circle1,
-    .circle2,
-    .circle3,
-    .circle4{
-        border-radius: 100px;
-    }
-    .circle1{
-        height: 110px;
-        width: 110px;
-        top: 15%;
-        left: 8%;
-        animation: forme1 ease infinite 5s;
-    }
-    .circle2{
-        height: 50px;
-        width: 50px;
-        top: 7%;
-        left: 59%;
-        animation: forme1 linear infinite 10s;
-    }
-    .circle3{
-        height: 80px;
-        width: 80px;
-        top: 22%;
-        left: 73%;
-        animation: forme3 5s infinite ease-in-out;
-    }
-    .circle4{
-        height: 120px;
-        width: 120px;
-        top: 60%;
-        left: 80%;
-        animation: forme2 infinite ease-in-out 10s;
-    }
-    .carre1,
-    .carre2{
-        border-radius: 20px;
-    }
-    .carre1{
-        height: 130px;
-        width: 130px;
-        top: 65%;
-        left: 13%;
-        transform-origin: top left;
-        animation: forme4 infinite ease-in-out 10s;
-    }
-    .carre2{
-        height: 150px;
-        width: 150px;
-        top: 70%;
-        left: 80%;
-        animation: forme4 15s infinite ease-in-out;
-    }
     
+    
+}
+
+.purple-animated-bg{
+    height: 100%;
+    width: 100%;
+    background-size: 90px 90px;
+    background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.072) 3px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 3px, transparent 1px);
+    position: absolute;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    animation: grille 10s infinite linear;
+}
+
+.form-header{
+    position: absolute;
+    z-index: 120;
+    background-color: rgba(255, 255, 255, 0.136);
+}
+.circle1,
+.circle2,
+.circle3,
+.circle4{
+    border-radius: 100px;
+}
+.circle1{
+    height: 110px;
+    width: 110px;
+    top: 15%;
+    left: 8%;
+    animation: forme1 ease infinite 5s;
+}
+.circle2{
+    height: 50px;
+    width: 50px;
+    top: 7%;
+    left: 59%;
+    animation: forme1 linear infinite 10s;
+}
+.circle3{
+    height: 80px;
+    width: 80px;
+    top: 22%;
+    left: 73%;
+    animation: forme3 5s infinite ease-in-out;
+}
+.circle4{
+    height: 120px;
+    width: 120px;
+    top: 60%;
+    left: 80%;
+    animation: forme2 infinite ease-in-out 10s;
+}
+.carre1,
+.carre2{
+    border-radius: 20px;
+}
+.carre1{
+    height: 130px;
+    width: 130px;
+    top: 65%;
+    left: 13%;
+    transform-origin: top left;
+    animation: forme4 infinite ease-in-out 10s;
+}
+.carre2{
+    height: 150px;
+    width: 150px;
+    top: 70%;
+    left: 80%;
+    animation: forme4 15s infinite ease-in-out;
 }
 
 section{
@@ -365,19 +381,7 @@ section{
     }
 }
 
-.purple-animated-bg{
-    height: 100%;
-    width: 100%;
-    background-size: 90px 90px;
-    background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.072) 3px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 3px, transparent 1px);
-    position: absolute;
-    z-index: 100;
-    top: 0;
-    left: 0;
-    animation: grille 10s infinite linear;
-}
+
 
 .section-formulaire{
     color: var(--light);
