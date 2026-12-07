@@ -417,7 +417,7 @@ header{
 footer{
     height: 15dvh;
     background: linear-gradient(90deg, rgb(25, 30, 53), rgb(53, 65, 121));
-    color: var(--light);
+    color: rgba(255, 255, 255, 0.717);
     display: flex;
     justify-content: space-between;
     padding: 100px;
@@ -431,8 +431,19 @@ footer{
         display: inherit;
         gap: 3rem;
         a{
-            color: var(--light);
+            color: rgba(255, 255, 255, 0.717);
             font-size: 1.1rem;
+            padding-bottom: 11px;
+            background-image: linear-gradient(var(--secondary), var(--secondary));
+            background-size: 0% 0.15em;
+            background-position-y: 100%;
+            background-position-x: 0%;
+            background-repeat: no-repeat;
+            transition: background-size 0.2s ease-in-out, color 0.1s linear;
+            &:hover{
+                color: var(--light);
+                background-size: 100% 0.15em;
+            }
         }
     }
 }
