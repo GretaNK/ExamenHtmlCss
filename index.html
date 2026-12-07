@@ -21,7 +21,7 @@
         </div>
     </nav>
 
-    <header>
+    <header class="purple-animated-bg">
         <h2>CREATIVE DESIGNER</h2>
         <h1>Transforming Ideas Into Beautiful Experiences</h1>
         <p>I craft digital experiences that captivate, engage, and inspire through thoughtful design and innovative solutions</p>
@@ -166,25 +166,36 @@
             </div>
         </section>
 
-        <section class="section-formulaire">
+        <section class="section-formulaire purple-animated-bg">
             <h2>Let's Work Together</h2>
+            <div class="section-line"></div>
             <p>Ready to bring your vision to life? Let's discuss how we can create something amazing together. I'm always excited to take on new challenges and collaborate on innovative projects.</p>
 
             <form action="">
                 <fieldset>
 
-                    <label for="name">Name</label>
-                    <input type="text" name="name" placeholder="Your full name" required>
+                    <div class="form-top">
+                        <div class="input-cont">
+                            <label for="name">Name</label>
+                            <input type="text" name="name" placeholder="Your full name" required>
+                        </div>
 
-                    <label for="mail">Email</label>
-                    <input type="email" name="mail" placeholder="your.email@example.com" required>
+                        <div class="input-cont">
+                            <label for="mail">Email</label>
+                            <input type="email" name="mail" placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
 
-                    <label for="subject">Subject</label>
-                    <input type="text" name="subject" placeholder="What's this about ?">
-
-                    <label for="message">Message</label>
-                    <textarea name="message" id="" placeholder="Tell me about your project..." required></textarea>
-
+                    <div class="input-cont">
+                        <label for="subject">Subject</label>
+                        <input type="text" name="subject" placeholder="What's this about ?">
+                    </div>
+                    
+                    <div class="input-cont">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    
                     <button type="submit">Send Message</button>
                 </fieldset>
             </form>
