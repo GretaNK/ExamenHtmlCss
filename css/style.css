@@ -242,6 +242,7 @@ section{
             height: 700px;
             border-radius: 30px;
             box-shadow: var(--medium) 0 0 10px 10px;
+            transition: transform 0.2s linear ;
             .card-img{
                 position: relative;
                 width: 100%;
@@ -255,7 +256,7 @@ section{
                     position: absolute;
                     height: 100%;
                     width: 100%;
-                    background-color: #ba77de36;
+                    background-color: #5274fe3b;
                     z-index: 100;
                     top: 0;
                     left: 0;
@@ -280,9 +281,22 @@ section{
                         padding: 10px 15px;
                         background-color: var(--medium);
                         color: var(--text-medium-dark);
+                        transition: color 0.1s linear, background-color 0.1s linear;
+                        &:hover{
+                            background-color: var(--secondary);
+                            color: var(--light);
+                        }
                     }
                 }
                 
+            }
+            &:hover{
+                transform: translateY(-20px);
+                .card-img{
+                    div{
+                        display: block;
+                    }
+                }
             }
         }
     }
