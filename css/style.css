@@ -156,24 +156,28 @@ header{
         width: 110px;
         top: 15%;
         left: 8%;
+        animation: forme1 ease infinite 5s;
     }
     .circle2{
         height: 50px;
         width: 50px;
         top: 7%;
         left: 59%;
+        animation: forme1 linear infinite 10s;
     }
     .circle3{
         height: 80px;
         width: 80px;
         top: 22%;
         left: 73%;
+        animation: forme3 5s infinite ease-in-out;
     }
     .circle4{
         height: 120px;
         width: 120px;
         top: 60%;
         left: 80%;
+        animation: forme2 infinite ease-in-out 10s;
     }
     .carre1,
     .carre2{

@@ -8,3 +8,33 @@
         opacity: 0;
     }
 }
+
+
+/* header formes */
+
+@keyframes forme1 {
+    0%,100%{
+        transform: translate(0);
+    }
+    50%{
+        transform: translate(20px, -40px);
+    }
+}
+
+@keyframes forme2 {
+    0%,100%{
+        transform: translate(0) scale(1);
+    }
+    50%{
+        transform: translate(-20px, 40px) scale(1.2);
+    }
+}
+
+@keyframes forme3 {
+    0%,100%{
+        transform: translate(0);
+    }
+    50%{
+        transform: translate(-20px, 20px);
+    }
+}
