@@ -33,6 +33,11 @@ nav{
     height: 10dvh;
     padding: 0 7vw;
     background-color: var(--light);
+    box-shadow: rgba(134, 134, 134, 0.362) 0 0 10px 10px;
+    position: sticky;
+    z-index: 999;
+    top: 0;
+    left: 0;
     .logo{
         span{
             font-size: 2.5rem;
@@ -48,7 +53,21 @@ nav{
         gap: 3rem;
         a{
             font-size: 1.5rem;
+            background-image: linear-gradient(#7a91e3, #4742e1);
+            background-size: 0% 0.15em;
+            background-position-y: 100%;
+            background-position-x: 50%;
+            background-repeat: no-repeat;
+            transition: background-size 0.2s ease-in-out;
+            padding-bottom: 10px ;
+            &:hover,
+            &:focus,
+            &:active {
+                background-size: 100% 0.15em;
+                color: #6a64d2;
+            }
         }
+        
     }
 }
 
