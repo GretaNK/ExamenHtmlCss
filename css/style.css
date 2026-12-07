@@ -234,7 +234,7 @@ section{
     .section-line{
         width: 80px;
         height: 5px;
-        background-image: linear-gradient(90deg, var(--primary), var(--secondary));
+        background-image: linear-gradient(90deg, var(--secondary), #4b479b);
         margin: 2rem 0 3rem;
     }
 }
