@@ -47,6 +47,9 @@
                     .info-btn{
                         transform: scale(1.3);
                         margin: 0 60px 50px 20px;
+                        &:hover{
+                            transform: scale(1.4);
+                        }
                     }
                 }
             }
@@ -66,7 +69,11 @@
                 }
                 &:hover{
                     transform: translate(0);
-                    box-shadow: none;
+                    .card-img{
+                        div{
+                            display: none;
+                        }
+                    }
                 }
             }
         }
