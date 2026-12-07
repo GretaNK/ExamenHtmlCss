@@ -205,6 +205,14 @@ section{
                     color: var(--secondary);
                     padding: 1rem 2rem;
                     border: 1px solid var(--medium-darker);
+                    transition-property: transform, background-color, color;
+                    transition-duration: 0.1s;
+                    transition-timing-function: linear;
+                    &:hover{
+                        background-color: var(--secondary);
+                        color: var(--light);
+                        transform: scale(1.1);
+                    }
                 }
                 
             }
